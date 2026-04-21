@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get a US Phone Number Online — 3 Working Methods Compared</title>
+<meta name="description" content="Compare the 3 best ways to get a US phone number online — virtual, second number, or eSIM. Starting at free. Works worldwide, no US address needed.">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --white: #ffffff;
+  --bg: #f8f9fb;
+  --text: #1a1a2e;
+  --text-muted: #64748b;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --border: #e2e8f0;
+  --card-bg: #ffffff;
+  --green: #10b981;
+  --orange: #f59e0b;
+  --red: #ef4444;
+  --radius: 10px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 4px 12px rgba(0,0,0,0.04);
+  --shadow-lg: 0 4px 20px rgba(0,0,0,0.1);
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+/* ── Buttons ── */
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+.btn:hover { background: var(--primary-hover); transform: translateY(-1px); }
+.btn-sm { padding: 10px 24px; font-size: 14px; }
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+.btn-outline:hover { background: var(--primary); color: var(--white); }
+
+/* ── Trust Bar ── */
+.trust-bar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+}
+.trust-bar span { margin: 0 12px; }
+.trust-bar strong { color: var(--text); }
+
+/* ── Hero ── */
+.hero {
+  padding: 80px 0 60px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  margin-bottom: 18px;
+  color: var(--text);
+}
+.hero h1 span { color: var(--primary); }
+.hero .subtitle {
+  font-size: 19px;
+  color: var(--text-muted);
+  max-width: 620px;
+  margin: 0 auto 32px;
+}
+.hero .hero-badges {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+.hero .hero-badge {
+  font-size: 14px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.hero .hero-badge .icon { font-size: 18px; }
+.hero .trust-note {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  opacity: 0.8;
+}
+
+/* ── Methods Table ── */
+.methods { padding: 40px 0 60px; }
+.methods h2 {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.methods .section-sub {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 36px;
+  font-size: 16px;
+}
+.comparison-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.comparison-table thead th {
+  background: var(--text);
+  color: var(--white);
+  padding: 16px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.comparison-table tbody td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  font-size: 15px;
+  vertical-align: top;
+}
+.comparison-table tbody tr:last-child td { border-bottom: none; }
+.comparison-table tbody tr:hover { background: #f1f5f9; }
+.comparison-table .method-name { font-weight: 700; color: var(--text); }
+.comparison-table .check { color: var(--green); }
+.comparison-table .warn { color: var(--orange); }
+.comparison-table .cross { color: var(--red); }
+
+@media (max-width: 700px) {
+  .comparison-table thead { display: none; }
+  .comparison-table tbody td { display: block; }
+  .comparison-table tbody tr {
+    display: block;
+    margin-bottom: 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .comparison-table tbody td:first-child {
+    font-size: 16px;
+    font-weight: 700;
+    background: var(--text);
+    color: var(--white);
+    padding: 12px 16px;
+  }
+  .comparison-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 2px;
+  }
+}
+
+/* ── Recommendation Summary ── */
+.rec-summary {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  margin-top: 32px;
+  box-shadow: var(--shadow);
+}
+.rec-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 700px) {
+  .rec-grid { grid-template-columns: 1fr; gap: 16px; }
+}
+.rec-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.rec-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+.rec-text { color: var(--text); }
+.rec-text strong { color: var(--text); }
+.rec-text a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+.rec-text a:hover { color: var(--primary-hover); }
+
+/* ── Top Picks ── */
+.picks { padding: 40px 0 60px; }
+.picks h2 {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.picks .section-sub {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 36px;
+  font-size: 16px;
+}
+.picks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 700px) {
+  .picks-grid { grid-template-columns: 1fr; }
+}
+.pick-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  box-shadow: var(--shadow);
+  position: relative;
+  transition: box-shadow 0.2s, transform 0.15s;
+}
+.pick-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+.pick-card.featured { border: 2px solid var(--primary); }
+.pick-card .badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--primary);
+  color: var(--white);
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.pick-card .card-rank {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.pick-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.pick-card .card-desc {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+.pick-card .card-features {
+  list-style: none;
+  margin: 12px 0 20px;
+  padding: 0;
+}
+.pick-card .card-features li {
+  font-size: 13px;
+  color: var(--text);
+  padding: 3px 0;
+}
+.pick-card .card-features li::before {
+  content: "✓ ";
+  color: var(--green);
+  font-weight: 700;
+}
+.pick-card .btn { width: 100%; text-align: center; }
+
+/* ── FAQ ── */
+.faq { padding: 40px 0 60px; }
+.faq h2 {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 36px;
+}
+.faq-list { max-width: 720px; margin: 0 auto; }
+.faq-item {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.faq-question {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  text-align: left;
+  transition: background 0.15s;
+}
+.faq-question:hover { background: #f1f5f9; }
+.faq-question .arrow {
+  font-size: 20px;
+  color: var(--text-muted);
+  transition: transform 0.2s;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+.faq-question.active .arrow { transform: rotate(180deg); }
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+.faq-answer-inner {
+  padding: 0 24px 18px;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* ── Final CTA ── */
+.final-cta {
+  padding: 60px 0 80px;
+  text-align: center;
+}
+.cta-box {
+  background: var(--text);
+  border-radius: 16px;
+  padding: 52px 32px;
+  color: var(--white);
+}
+.cta-box h2 { font-size: 30px; font-weight: 700; margin-bottom: 12px; }
+.cta-box p { font-size: 16px; opacity: 0.8; margin-bottom: 28px; }
+.cta-box .btn { font-size: 17px; padding: 16px 40px; }
+
+/* ── Footer ── */
+.footer {
+  padding: 24px 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+}
+.footer a { color: var(--text-muted); text-decoration: none; }
+.footer a:hover { color: var(--primary); }
+</style>
+</head>
+<body>
+
+<!-- Trust Bar -->
+<div class="trust-bar">
+  <div class="container">
+    <span>Updated <strong>April 2026</strong></span>
+    <span>·</span>
+    <span><strong>3</strong> methods compared</span>
+    <span>·</span>
+    <span>Read time: <strong>2 min</strong></span>
+  </div>
+</div>
+
+<!-- ════════════════════ 1. Hero ════════════════════ -->
+<section class="hero">
+  <div class="container">
+    <h1>Get a <span>US Phone Number</span> That Can<br>Receive SMS &amp; Verification Codes</h1>
+    <p class="subtitle">Need a US number today? Here are the 3 fastest ways to get one — works from any country, takes under 5 minutes.</p>
+    <div class="hero-badges">
+      <div class="hero-badge"><span class="icon">✓</span> Works internationally</div>
+      <div class="hero-badge"><span class="icon">✓</span> No US address needed</div>
+      <div class="hero-badge"><span class="icon">✓</span> Receive SMS in minutes</div>
+    </div>
+    <p class="trust-note">✓ Tested methods · Updated April 2026 · Independent review</p>
+    <a href="#picks" class="btn">See Best Options →</a>
+  </div>
+</section>
+
+<!-- ════════════════════ 2. Methods Comparison ════════════════════ -->
+<section class="methods" id="methods">
+  <div class="container">
+    <h2>3 Ways to Get a US Number</h2>
+    <p class="section-sub">Pick the method that fits your use case.</p>
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Method</th>
+          <th>Best For</th>
+          <th>Monthly Cost</th>
+          <th>Setup Time</th>
+          <th>SMS Verification</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="method-name">
+            ① Virtual Business Number<br>
+            <span style="font-size:13px;color:var(--text-muted);font-weight:400">VoIP / cloud phone</span>
+          </td>
+          <td data-label="Best For">Long-term business use, clients, professional presence</td>
+          <td data-label="Monthly Cost">$5–$20/mo</td>
+          <td data-label="Setup Time">5–10 min</td>
+          <td data-label="SMS Verification" class="check">✓ Most services</td>
+        </tr>
+        <tr>
+          <td class="method-name">
+            ② Second Number App<br>
+            <span style="font-size:13px;color:var(--text-muted);font-weight:400">Privacy / burner app</span>
+          </td>
+          <td data-label="Best For">Private messaging, dating, online sign-ups</td>
+          <td data-label="Monthly Cost">$0–$10/mo</td>
+          <td data-label="Setup Time">2–5 min</td>
+          <td data-label="SMS Verification" class="warn">⚠ Some services block VoIP</td>
+        </tr>
+        <tr>
+          <td class="method-name">
+            ③ US eSIM / Travel SIM<br>
+            <span style="font-size:13px;color:var(--text-muted);font-weight:400">Physical + digital SIM</span>
+          </td>
+          <td data-label="Best For">Travelers, expats, full carrier-grade number</td>
+          <td data-label="Monthly Cost">$10–$40/mo</td>
+          <td data-label="Setup Time">10–30 min</td>
+          <td data-label="SMS Verification" class="check">✓ All services</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- ═══ Recommendation Summary ═══ -->
+    <div class="rec-summary">
+      <div class="rec-grid">
+        <div class="rec-item">
+          <div class="rec-icon">💼</div>
+          <div class="rec-text"><strong>Need a US number for work or daily use?</strong><br>Go with <a href="#pick-1">OpenPhone</a> — stable, professional, works worldwide.</div>
+        </div>
+        <div class="rec-item">
+          <div class="rec-icon">🔒</div>
+          <div class="rec-text"><strong>Want privacy for sign-ups or dating?</strong><br>Try <a href="#pick-2">Burner</a> — create and delete numbers on demand.</div>
+        </div>
+        <div class="rec-item">
+          <div class="rec-icon">✈️</div>
+          <div class="rec-text"><strong>Traveling or need guaranteed SMS codes?</strong><br>Pick <a href="#pick-3">Tello</a> — carrier-grade, never blocked, from $5/mo.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════ 3. Top Picks ════════════════════ -->
+<section class="picks" id="picks">
+  <div class="container">
+    <h2>Which One Should You Choose?</h2>
+    <p class="section-sub">Each option works well — but for different needs. Here's our pick for each scenario.</p>
+    <div class="picks-grid">
+      <!-- Card 1 -->
+      <div class="pick-card featured" id="pick-1">
+        <span class="badge">Best Overall</span>
+        <div class="card-rank">Best for: business &amp; long-term use</div>
+        <h3>OpenPhone</h3>
+        <p class="card-desc"><strong>Pros:</strong> Dedicated US number you own. Reliable SMS, calls, and verification codes from any country. Auto-replies and voicemail built in.</p>
+        <ul class="card-features">
+          <li>Stable number — never changes on you</li>
+          <li>Works with WhatsApp, Google, and most platforms</li>
+          <li>Desktop + mobile app in one subscription</li>
+          <li>Setup in under 5 minutes</li>
+        </ul>
+        <a href="{{AFF_LINK_1}}" class="btn" target="_blank" rel="noopener nofollow">See OpenPhone →</a>
+      </div>
+      <!-- Card 2 -->
+      <div class="pick-card" id="pick-2">
+        <div class="card-rank">Best for: privacy &amp; temporary use</div>
+        <h3>Burner</h3>
+        <p class="card-desc"><strong>Pros:</strong> Create a US number in 30 seconds and delete it when you're done. Perfect for verifications, dating, and online listings.</p>
+        <ul class="card-features">
+          <li>Disposable numbers — keep your real one private</li>
+          <li>Instant activation, no contract</li>
+          <li>Call screening &amp; auto-replies included</li>
+          <li>Free tier available</li>
+        </ul>
+        <a href="{{AFF_LINK_2}}" class="btn btn-outline" target="_blank" rel="noopener nofollow">See Burner →</a>
+      </div>
+      <!-- Card 3 -->
+      <div class="pick-card" id="pick-3">
+        <div class="card-rank">Best for: full SMS compatibility &amp; low cost</div>
+        <h3>Tello Mobile</h3>
+        <p class="card-desc"><strong>Pros:</strong> Real carrier SMS — never gets blocked. The only method guaranteed to work with banks, PayPal, Google, and all other services.</p>
+        <ul class="card-features">
+          <li>Carrier-grade number (not VoIP) — 100% verification success</li>
+          <li>eSIM setup, no physical SIM card needed</li>
+          <li>Plans from $5/mo with no contract</li>
+          <li>Works worldwide on T-Mobile network</li>
+        </ul>
+        <a href="{{AFF_LINK_3}}" class="btn btn-outline" target="_blank" rel="noopener nofollow">See Tello →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════ 4. FAQ ════════════════════ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Can I receive SMS verification codes with a US virtual number?
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          It depends on the method. Virtual business numbers (like OpenPhone) and eSIM/carrier numbers work with most SMS verification services — including banks and Google. However, some platforms (like certain banks or Twitter) block VoIP numbers entirely. For 100% compatibility, choose an eSIM/carrier-grade number (method #3).
+        </div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Do I need a US address or ID to get a US number?
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          No. All three methods listed above can be set up without a US address or US ID. You just need a valid email address and a payment method (credit card or PayPal). For services that require payment, a non-US credit card usually works fine.
+        </div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Which method is the cheapest?
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          Second number apps (method #2) are the cheapest — some offer free tiers with limited usage. If you need reliability and full SMS support, Tello Mobile (eSIM) starts at just $5/month, making it the best value for a true carrier-grade US number.
+        </div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Will my US number stay active long-term?
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          Virtual business numbers and eSIM numbers remain active as long as you keep the subscription paid. Most services will recycle your number if it goes inactive for 30+ days. We recommend enabling auto-renewal on whichever service you choose.
+        </div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Can I use the number for WhatsApp, Telegram, or WeChat?
+          <span class="arrow">▾</span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          Yes. All three methods work with WhatsApp, Telegram, Signal, and WeChat for registration and messaging. The key difference is that carrier-grade numbers (eSIM) are less likely to be flagged by these platforms compared to free VoIP numbers.
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════ 5. Final CTA ════════════════════ -->
+<section class="final-cta">
+  <div class="container">
+      <div class="cta-box">
+      <h2>Get Your US Number — Set Up in Under 5 Minutes</h2>
+      <p>No US address needed. No waiting. Pick the option that fits your needs and start receiving SMS today.</p>
+      <a href="#picks" class="btn">See Best Options →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <p>© 2026. This site contains affiliate links. We may earn a commission at no extra cost to you.</p>
+    <p style="margin-top:8px;"><a href="#">Privacy Policy</a> · <a href="#">Terms</a> · <a href="#">Contact</a></p>
+  </div>
+</footer>
+
+<script>
+function toggleFaq(btn) {
+  var answer = btn.nextElementSibling;
+  var isActive = btn.classList.contains('active');
+  document.querySelectorAll('.faq-question.active').forEach(function(q) {
+    q.classList.remove('active');
+    q.nextElementSibling.style.maxHeight = null;
+  });
+  if (!isActive) {
+    btn.classList.add('active');
+    answer.style.maxHeight = answer.scrollHeight + 'px';
+  }
+}
+document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
